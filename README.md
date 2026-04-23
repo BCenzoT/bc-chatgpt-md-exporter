@@ -116,4 +116,4 @@ pnpm build
 - This project is not affiliated with or endorsed by OpenAI
 - This project is released under the MIT License
 
-See [LICENSE](/Users/bernardo/Documents/Codex/2026-04-22-i-want-a-proprietary-chrome-extension/LICENSE) for the full text.
+See [`LICENSE`](./LICENSE) for the full text.
